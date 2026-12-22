@@ -1,0 +1,38 @@
+# LendingClub – Key Business Insights
+
+## 1. Loan Portfolio Overview
+
+- The portfolio contains approximately **39.7K loans**, with a total requested loan amount of **$446M**.
+- Approximately **$435M was funded**, representing 97.58% of the requested amount.
+- The fully paid rate is **82.96%**, indicating strong repayment performance across the portfolio.
+- Loan issuance increased significantly over time, reaching approximately **$261M in 2011**.
+
+## 2. Lending & Funding Analysis
+
+- **Debt Consolidation** received the highest funding at approximately **$231M**, making it the largest loan purpose.
+- California recorded the highest funding, with approximately **7.1K loans and $77.8M funded**.
+- Mortgage and Rent borrowers accounted for the largest funding amounts, at approximately **$218M and $185M**, respectively.
+- Grade B received the highest funding exposure, followed by Grades C and A.
+- 36-month loans accounted for approximately **$279M**, compared with $166M for 60-month loans.
+
+## 3. Credit Risk & Loan Default Analysis
+
+- Approximately **6K loans were charged off**, resulting in an overall charge-off rate of **14.17%**.
+- Grade B recorded the highest number of charged-off loans (1,425), followed by Grades C (1,347) and D (1,118).
+- Debt Consolidation had the highest charge-off count, with **2,767 loans**.
+- The Key Influencers analysis identified Debt Consolidation as an important factor associated with higher charged-off loan counts.
+- The charge-off rate declined from 17.93% in 2007 to 12.60% in 2009, before increasing to 15.04% in 2011.
+
+## 4. Key Business Takeaways
+
+- Debt Consolidation represents the largest funding segment and deserves close credit-risk monitoring.
+- Grades B, C, and D account for a substantial share of charged-off loans.
+- California is the leading state in both loan volume and funding.
+- The increase in loan issuance highlights portfolio growth, while the rising charge-off rate in 2011 indicates a need for stronger risk monitoring.
+- Lending decisions should consider borrower characteristics, loan grades, loan purposes, and repayment performance together.
+
+---
+
+**Conclusion**
+
+The analysis highlights strong loan funding and repayment performance, alongside identifiable concentrations of credit risk.Monitoring high-exposure loan purposes, credit grades, and geographic segments can help improve portfolio quality and support informed lending decisions.
