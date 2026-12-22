@@ -1,0 +1,32 @@
+# LendingClub – Business Questions
+
+## 1. Loan Portfolio & Credit Risk Analysis
+
+1. How many loans have been issued?
+2. What percentage of loans are fully paid?
+3. What is the total loan amount requested?
+4. How much money was actually funded?
+5. What is the average loan size?
+6. How much funding is distributed across verification statuses?
+7. Is the portfolio becoming more concentrated in certain loan categories?
+8. Is loan growth accompanied by increasing credit risk?
+
+## 2. Loan Portfolio & Lending Analysis
+
+1. How many loans have been issued?
+2. How much money was actually funded?
+3. What is the average funded amount?
+4. Which loan purposes receive the highest funding?
+5. Which states receive the highest funded amounts?
+6. How does funding differ across home ownership categories?
+7. Which combinations of grade, purpose, and loan term account for the largest exposure?
+
+## 3. Credit Risk & Loan Default Analysis
+
+1. How many loans have been issued?
+2. How many loans are charged off?
+3. What is the overall charge-off rate?
+4. What is the average interest rate?
+5. Which grade has the highest number of charged-off loans?
+6. Which combinations of purpose, grade, sub-grade, loan term, employment length, and home ownership have the highest charge-off rates?
+7. Which loan purpose has the highest charge-off count?
