@@ -98,6 +98,7 @@ Aspiring Data Analyst | MBA-Business Analytics & Finance | Data Analytics
 
 Interested in transforming raw data into meaningful business insights and supporting better business decisions through analytics.
 
+
 Technical Skills
 
 Excel,
@@ -106,6 +107,7 @@ Power BI,
 DAX,
 Power Query,
 Data Analysis & Visualization.
+
 
 Career Objective
 
