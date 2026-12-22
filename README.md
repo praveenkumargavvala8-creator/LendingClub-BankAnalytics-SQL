@@ -100,12 +100,13 @@ Interested in transforming raw data into meaningful business insights and suppor
 
 Technical Skills
 
-Excel
-SQL
-Power BI
-DAX
-Power Query
-Data Analysis & Visualization
+Excel,
+SQL,
+Power BI,
+DAX,
+Power Query,
+Data Analysis & Visualization.
+
 Career Objective
 
 Seeking an opportunity as a Data Analyst where I can apply analytical skills, solve business problems, and contribute to data-driven decision-making.
