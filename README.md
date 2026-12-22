@@ -88,10 +88,24 @@ The datasets are connected using the common `id` column.
 
 This analysis helps understand lending performance, funding distribution, borrower repayment patterns, and credit risk exposure. It also supports identifying potentially higher-risk loan segments for closer monitoring.
 
-## Author
+============================================================================================
 
-**Praveen Kumar Gavvala**
+## About Me
 
-Aspiring Data Analyst | MBA in Finance & Business Analytics
+Praveen Kumar Gavvala
 
-**Skills:** SQL | MySQL | Data Analysis | Business Analytics
+Aspiring Data Analyst | MBA-Business Analytics & Finance | Data Analytics
+
+Interested in transforming raw data into meaningful business insights and supporting better business decisions through analytics.
+
+Technical Skills
+
+Excel
+SQL
+Power BI
+DAX
+Power Query
+Data Analysis & Visualization
+Career Objective
+
+Seeking an opportunity as a Data Analyst where I can apply analytical skills, solve business problems, and contribute to data-driven decision-making.
